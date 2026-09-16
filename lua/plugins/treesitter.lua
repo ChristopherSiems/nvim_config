@@ -5,14 +5,17 @@ return {
     opts.ensure_installed = {
       "bash",
       "bibtex",
+      "dot",
       "hyprlang",
       "latex",
       "lua",
       "markdown",
       "markdown_inline",
       "python",
+      "sql",
       "toml",
       "typst",
+      "yaml",
     }
   end,
 }

@@ -15,6 +15,7 @@ return {
         "tinymist",
         "tombi",
         "qmlls",
+        "yamlls",
       },
     },
   },

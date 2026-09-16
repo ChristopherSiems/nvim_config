@@ -4,6 +4,7 @@ return {
     inlay_hints = { enabled = true, exclude = { "python" } },
     servers = {
       bashls = { enabled = true },
+      dotls = { enabled = true },
       hyprls = { enabled = true },
       marksman = { enabled = true },
       pyrefly = { enabled = true },
@@ -30,6 +31,7 @@ return {
       },
       tombi = { enabled = true },
       qmlls = { enabled = true },
+      yamlls = { enabled = true },
     },
   },
 }
